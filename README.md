@@ -52,6 +52,3 @@ docker run --rm -p 8000:8000 churn-service
 - Drift check covers numeric columns only; PSI or Evidently could be added
 - Decision threshold fixed at 0.5; could be tuned to the cost of missed churners
 - No cloud deployment or CI yet (GitHub Actions would be the next step)
-
-## Responsible AI notes
-`customerID` is dropped. Features such as gender and SeniorCitizen could introduce bias, so model performance should be checked across groups before real use.
